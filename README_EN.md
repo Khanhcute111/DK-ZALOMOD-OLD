@@ -1,61 +1,48 @@
-<div align="center"> 
+<div align="center">
 
-# ZaloXposed
-
-</div>
-
-An Xposed module for [Zalo](https://play.google.com/store/apps/details?id=com.zing.zalo) that provides various functionalities and enhancements.
-
-Join our **[Discord server](https://discord.gg/33cqtZU7Ux)** to discuss about ZaloXposed, share ideas, exchange knowledge, and connect with other community members!
-
-<div align="center"> 
-
-[![Discord server (invite with linked roles)](https://discord.com/api/guilds/1115634791321190420/widget.png?style=banner3)](https://discord.gg/33cqtZU7Ux)
+# DK-ZaloXposed
+### DUY KHÁNH MOD
 
 </div>
 
----
-
-<br>
+A community customization based on [ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed) by ElectroHeavenVN. This Xposed module provides functionality and enhancements for [Zalo](https://play.google.com/store/apps/details?id=com.zing.zalo).
 
 > [!NOTE]
-> **This project is in active development.** Some features may not work as expected. Please report any issues you encounter.
+> This fork changes the app label, splash branding and documentation. The original in-Zalo settings entry and upstream functionality retain their original names.
 
 > [!WARNING]
-> Using this module may **violate [Zalo's Terms of Service](https://zalo.vn/dieukhoan/).** Use at your own risk. The author is not responsible for any account bans or other consequences.
+> Using this module may **violate [Zalo's Terms of Service](https://zalo.vn/dieukhoan/).** Use at your own risk. The authors are not responsible for account restrictions or other consequences.
 
 ## Download
-Visit the **[Latest](https://github.com/ElectroHeavenVN/ZaloXposed/releases/latest) / [Nightly](https://github.com/ElectroHeavenVN/ZaloXposed/releases/tag/nightly) Releases page** to download ZaloXposed.
+Only install an APK from the [DK-ZaloXposed Releases](../../releases) after a successful build. Do not substitute an upstream release APK.
 
 ## Features
+Most upstream features can be toggled from the **ZaloXposed** entry in the **Me** tab. Some features require an app restart to take effect.
 
-Most features can be toggled from the **ZaloXposed** entry in the **Me** tab. Some features require a restart to take effect.
-
-Some features include:
+Upstream features include:
 - **Anti-Recall and Anti-Delete:** Prevents messages from being recalled or deleted.
 - **Disable tracking, logging and analytics:** Blocks Zalo's tracking, logging, and analytics attempts.
 - **Hide ads:** Removes various advertisements and promotional content from the app.
 - **Hide typing indicators and "Seen" status:** Blocks sending typing and read receipts.
-- **Restore hidden features:** Brings back removed features like profile music, Google Drive backup, etc.
+- **Restore hidden features:** Brings back removed features like profile music and Google Drive backup.
 - **UI/UX enhancements:** Custom backgrounds, extended menus, Mini Chat, and more.
-- **Unlock premium features:** Unlocks certain premium features without payment. 
+- **Unlock premium features:** Unlocks certain premium features without payment.
 
 ## How to use
-
-1. Make sure you have a rooted Android device (permanent root access or temporary root via exploit, it's up to you).
+1. Make sure your Android device is rooted (permanent or temporary root).
 2. Install an Xposed framework, preferably [Vector](https://github.com/JingMatrix/Vector).
-3. Install the module APK and enable it, with the scope set to **Zalo** (`com.zing.zalo`).
+3. Install the module APK and enable it with the scope set to **Zalo** (`com.zing.zalo`).
 4. Force-stop and reopen Zalo.
-5. Open Zalo and find the **ZaloXposed** entry at the top of the **Me** tab.
-6. Configure the settings as desired. Select **Restart app** button at the bottom of the settings page to apply changes that require a restart.
+5. Find the **ZaloXposed** entry in the **Me** tab.
+6. Configure settings as desired. Some changes require selecting **Restart app** at the bottom of the settings page.
 
-## License
+## License and credits
+This project is distributed under the **AGPL-3.0** license. Preserve upstream notices and attribution. Original source: [ElectroHeavenVN/ZaloXposed](https://github.com/ElectroHeavenVN/ZaloXposed).
 
-This project is licensed under the AGPL-3.0 License. See the [LICENSE](https://github.com/ElectroHeavenVN/ZaloXposed/blob/main/LICENSE) file for details.
-
-## Credits
-
-- [libxposed API](https://github.com/libxposed/api) ([Mirror](https://github.com/JingMatrix/libxposed-api)) — modern Xposed API.
+- [libxposed API](https://github.com/libxposed/api) — modern Xposed API.
 - [DexKit](https://github.com/luckypray/DexKit) — runtime dex querying.
 - [smali/dexlib2](https://github.com/google/smali) — dex disassembly.
-- [NPatch](https://github.com/7723mod/NPatch) - Rootless Xposed framework powered by Vector core.
+- [NPatch](https://github.com/7723mod/NPatch) — Rootless Xposed framework powered by Vector core.
+
+## Build note
+The upstream workflows download native libraries from the private `ElectroHeavenVN/ZaloXposedNative` repository and require access and signing secrets. Availability of those secrets in this fork has not been verified, so a successful APK build cannot yet be guaranteed.
