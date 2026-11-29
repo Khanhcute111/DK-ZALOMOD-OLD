@@ -1,4 +1,4 @@
 <resources>
-    <string name="app_name">ZaloXposed</string>
-    <string name="module_description">Xposed module for Zalo</string>
+    <string name="app_name">DK-ZaloXposed</string>
+    <string name="module_description">DK-ZaloXposed — bản tuỳ biến cộng đồng của ZaloXposed</string>
 </resources>
